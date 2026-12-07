@@ -1,0 +1,19 @@
+{
+  "name": "menopause-bone-health-starter",
+  "displayName": "Menopause Bone Health & Osteoporosis - Free Starter",
+  "version": "1.0.0",
+  "description": "A warm, evidence-based introduction to bone health in perimenopause and after menopause for women in Canada and the United States: why bone loss speeds up, how fast and when, why fractures matter, whether bone loss can be reversed, a quick bone risk check-in that never diagnoses, and the warning signs that need a doctor. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-bone-health-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-bone-health-starter/issues",
+  "keywords": [
+    "menopause",
+    "osteoporosis",
+    "bone health",
+    "bone density",
+    "osteopenia",
+    "women's health"
+  ]
+}
